@@ -1,0 +1,200 @@
+:root {
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card-bg: #ffffff;
+  --accent: #2563eb;
+  --border: #cbd5e1;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --text: #f8fafc;
+  --card-bg: #1e293b;
+  --accent: #38bdf8;
+  --border: #334155;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 8%;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background-color: var(--bg);
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+#theme-toggle {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 5rem 8% 3rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.6rem;
+}
+
+.highlight {
+  color: var(--accent);
+}
+
+.hero p {
+  font-size: 1.15rem;
+  opacity: 0.85;
+}
+
+/* Sections */
+.section {
+  padding: 3.5rem 8%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-size: 1.9rem;
+  margin-bottom: 1.5rem;
+}
+
+/* 4 Horizontal Boxes */
+.projects-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.project-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 180px;
+  padding: 1.5rem;
+  background-color: var(--card-bg);
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.project-box:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  border-style: solid;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.box-number {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.project-box h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.project-box p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: var(--accent);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--border);
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Responsive for tablets & phones */
+@media (max-width: 900px) {
+  .projects-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .projects-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Stylish Italic Signature ONLY for Your Name */
+.signature-name {
+  font-family: 'Dancing Script', cursive;
+  font-style: italic;
+  font-size: 3.6rem;
+  color: var(--accent);
+  font-weight: 700;
+  padding-left: 8px;
+}

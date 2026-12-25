@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Signature Font from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  
+  <!-- Connect your CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <a href="#home" class="logo">MyPortfolio</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Main Intro Section -->
+  <section id="home" class="hero">
+    <h1>Hi, I'm <span class="signature-name">Mohammed Shafeek S</span></h1>
+    <p>Developer | Problem Solver | Builder</p>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>Write a short intro about yourself here.</p>
+  </section>
+
+  <!-- 4 Blank Project Boxes -->
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div class="projects-row">
+      
+      <a href="tic-tac-toe.html" class="project-box">
+        <span class="box-number">01</span>
+        <h3>Tic-Tac-Toe</h3>
+      </a>
+
+      <a href="#" class="project-box">
+        <span class="box-number">02</span>
+        <h3>Coming Soon</h3>
+      </a>
+
+      <a href="#" class="project-box">
+        <span class="box-number">03</span>
+        <h3>Coming Soon</h3>
+      </a>
+
+      <a href="#" class="project-box">
+        <span class="box-number">04</span>
+        <h3>Coming Soon</h3>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Want to connect? Send me an email.</p>
+    <a href="mailto:youremail@example.com" class="btn">Email Me</a>
+  </section>
+
+  <!-- Bottom Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name</p>
+  </footer>
+
+  <!-- Connect your JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
